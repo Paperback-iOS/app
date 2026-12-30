@@ -14,9 +14,9 @@ The best way to keep the developers up to date with found bugs or wanted feature
 Here are some rules which you will need to follow to make it easier for the developers to help you out:
 
 1. Use your common sense.
-2. It is recommended that you use the latest available version of the app (currently 0.8), 0.7 and lower is deprecated.
+2. It is recommended that you use the latest available version of the app (currently 0.9), 0.8 and lower is deprecated.
 3. Don't make GitHub issues regarding third party extensions, those won't get any support here and will get closed (instead contact the extension developer).
-4. Make sure your issue hasn't been answered in the [troubleshooting FAQs](https://paperback.moe/help/faq/) or the \#help-desk channel on the [official Discord](https://discord.com/invite/Paperback).
+4. Make sure your issue hasn't been answered in the [troubleshooting FAQs](https://paperback.moe/faq/) or the \#help-desk channel on the [official Discord](https://discord.com/invite/Paperback).
 5. Check the [issue tracker](https://github.com/Paperback-iOS/app/issues) to make sure you don't make any duplicates.
 6. Make sure that all the info you provide is accurate, if this isn't the case then the developers won't be able to help you and your issue will be closed.
 7. Understand that fixing bugs and adding new features may take some time.
